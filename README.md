@@ -1,3 +1,5 @@
+<img width="1375" height="871" alt="Screenshot 2025-09-08 225747" src="https://github.com/user-attachments/assets/76cd2364-80bf-40d3-a1f9-adbc5f6b352c" />
+
 🤖 Gemini Chatbot with Memory + Real-Time Search
 
 A Flask-based chatbot powered by Google Gemini API that can:
