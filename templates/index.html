@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gemini Chatbot</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f4; }
+        .chat-box { width: 60%; margin: auto; background: white; padding: 20px; border-radius: 10px; }
+        .user { color: blue; font-weight: bold; }
+        .bot { color: green; font-weight: bold; }
+        .message { margin: 10px 0; }
+        input[type="text"] { width: 80%; padding: 10px; }
+        button { padding: 10px; }
+    </style>
+</head>
+<body>
+    <div class="chat-box">
+        <h2>🤖 Gemini Chatbot</h2>
+        <div>
+            {% for chat in chat_history %}
+                <div class="message"><span class="user">You:</span> {{ chat.user }}</div>
+                <div class="message"><span class="bot">Bot:</span> {{ chat.bot }}</div>
+            {% endfor %}
+        </div>
+        <form method="POST">
+            <input type="text" name="user_input" placeholder="Type a message..." required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</body>
+</html>
